@@ -42,13 +42,14 @@ steps:
     command: 'publish'
     publishWebProjects: true  #Automatically find ASP.NET web projects, Instead of manually specifying projects-MyStore.csproj
     arguments: '--configuration $(buildConfiguration) --output $(Build.ArtifactStagingDirectory)'
-    zipAfterPublish: true
+    zipAfterPublish: true  # Because deployment systems prefer one deployable package instead of hundreds of loose files.
 
 # Publish build artifacts
 - task: PublishBuildArtifacts@1
   displayName: 'Publish Build Artifacts'
 
   inputs:
-    PathtoPublish: '$(Build.ArtifactStagingDirectory)'
+    PathtoPublish: '$(Build.ArtifactStagingDirectory)' # Take everything inside the Artifact Staging Directory and publish/store it as build artifacts.
     ArtifactName: 'MyWebStore'
     publishLocation: 'Container'
+
