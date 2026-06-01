@@ -1,0 +1,55 @@
+trigger:
+- main
+
+pool:
+  name: 'Default'
+
+variables:
+  buildConfiguration: 'Release'
+
+steps:
+
+# Install .NET SDK
+- task: UseDotNet@2
+  displayName: 'Install .NET SDK'
+
+  inputs:
+    packageType: 'sdk'
+    version: '8.x'
+
+# Restore dependencies
+- task: DotNetCoreCLI@2
+  displayName: 'Restore Packages'
+
+  inputs:
+    command: 'restore'
+    projects: '**/*.csproj'
+
+# Build the project
+- task: DotNetCoreCLI@2
+  displayName: 'Build Project'
+
+  inputs:
+    command: 'build'
+    projects: '**/*.csproj'
+    arguments: '--configuration $(buildConfiguration)'
+
+# Publish the application
+- task: DotNetCoreCLI@2
+  displayName: 'Publish Website'
+
+  inputs:
+    command: 'publish'
+    publishWebProjects: true  #Automatically find ASP.NET web projects, Instead of manually specifying projects-MyStore.csproj
+    arguments: '--configuration $(buildConfiguration) --output $(Build.ArtifactStagingDirectory)'
+    zipAfterPublish: true  # Because deployment systems prefer one deployable package instead of hundreds of loose files.
+
+# Publish build artifacts
+- task: PublishBuildArtifacts@1
+  displayName: 'Publish Build Artifacts'
+
+  inputs:
+    PathtoPublish: '$(Build.ArtifactStagingDirectory)' # Take everything inside the Artifact Staging Directory and publish/store it as build artifacts.
+    ArtifactName: 'MyWebStore'
+    publishLocation: 'Container'
+
