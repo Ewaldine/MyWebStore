@@ -1,3 +1,4 @@
+wwwroot\css\site.css
 wwwroot\favicon.ico
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
@@ -65,4 +66,3 @@ wwwroot\products\ipadpro11.jpg
 wwwroot\products\ps5.jpg
 wwwroot\products\sonywh1000xm5.jpg
 wwwroot\products\surfacepro9.jpg
-wwwroot\css\site.css
