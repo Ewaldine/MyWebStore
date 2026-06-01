@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\A270507\\source\\repos\\WebStore\\MVC-CRUD-Wep-App\\MyWebStore.csproj": {}
+    "C:\\Users\\A270507\\sbn\\mylearning\\MyWebStore\\MVC-CRUD-Wep-App\\MyWebStore.csproj": {}
   },
   "projects": {
-    "C:\\Users\\A270507\\source\\repos\\WebStore\\MVC-CRUD-Wep-App\\MyWebStore.csproj": {
+    "C:\\Users\\A270507\\sbn\\mylearning\\MyWebStore\\MVC-CRUD-Wep-App\\MyWebStore.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\A270507\\source\\repos\\WebStore\\MVC-CRUD-Wep-App\\MyWebStore.csproj",
+        "projectUniqueName": "C:\\Users\\A270507\\sbn\\mylearning\\MyWebStore\\MVC-CRUD-Wep-App\\MyWebStore.csproj",
         "projectName": "MyWebStore",
-        "projectPath": "C:\\Users\\A270507\\source\\repos\\WebStore\\MVC-CRUD-Wep-App\\MyWebStore.csproj",
+        "projectPath": "C:\\Users\\A270507\\sbn\\mylearning\\MyWebStore\\MVC-CRUD-Wep-App\\MyWebStore.csproj",
         "packagesPath": "C:\\Users\\A270507\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\A270507\\source\\repos\\WebStore\\MVC-CRUD-Wep-App\\obj\\",
+        "outputPath": "C:\\Users\\A270507\\sbn\\mylearning\\MyWebStore\\MVC-CRUD-Wep-App\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

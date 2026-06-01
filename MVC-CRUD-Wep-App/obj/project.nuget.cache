@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "d93PjD0uGrU=",
+  "dgSpecHash": "QtmacVXkhI0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\A270507\\source\\repos\\WebStore\\MVC-CRUD-Wep-App\\MyWebStore.csproj",
+  "projectFilePath": "C:\\Users\\A270507\\sbn\\mylearning\\MyWebStore\\MVC-CRUD-Wep-App\\MyWebStore.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\A270507\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\A270507\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

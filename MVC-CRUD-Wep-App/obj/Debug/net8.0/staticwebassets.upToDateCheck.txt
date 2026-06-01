@@ -1,4 +1,3 @@
-wwwroot\css\site.css
 wwwroot\favicon.ico
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
@@ -58,6 +57,7 @@ wwwroot\lib\jquery\dist\jquery.js
 wwwroot\lib\jquery\dist\jquery.min.js
 wwwroot\lib\jquery\dist\jquery.min.map
 wwwroot\lib\jquery\LICENSE.txt
+wwwroot\products\26052026101412789.jpg
 wwwroot\products\canoneosr50.jpg
 wwwroot\products\echodot5.jpg
 wwwroot\products\galaxys23ultra.jpg
@@ -65,3 +65,4 @@ wwwroot\products\ipadpro11.jpg
 wwwroot\products\ps5.jpg
 wwwroot\products\sonywh1000xm5.jpg
 wwwroot\products\surfacepro9.jpg
+wwwroot\css\site.css
