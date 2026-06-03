@@ -58,7 +58,7 @@ wwwroot\lib\jquery\dist\jquery.js
 wwwroot\lib\jquery\dist\jquery.min.js
 wwwroot\lib\jquery\dist\jquery.min.map
 wwwroot\lib\jquery\LICENSE.txt
-wwwroot\products\26052026101412789.jpg
+wwwroot\products\02062026121641272.jpg
 wwwroot\products\canoneosr50.jpg
 wwwroot\products\echodot5.jpg
 wwwroot\products\galaxys23ultra.jpg

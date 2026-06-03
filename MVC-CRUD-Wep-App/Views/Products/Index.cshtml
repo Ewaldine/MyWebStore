@@ -1,14 +1,22 @@
 ﻿@model List<Product>
+
 @{
     ViewData["Title"] = "Products";
 }
+
 <h2 class="text-center mb-5 text-list-products">List of Products</h2>
+
 <div class="row mb-5">
     <div class="col">
-        <a class="btn product-create-btn" asp-controller="Products" asp-action="Create">New Product</a>
+        <a class="btn product-create-btn"
+           asp-controller="Products"
+           asp-action="Create">
+            New Product
+        </a>
     </div>
     <div class="col"></div>
 </div>
+
 <table class="table custom-white">
     <thead>
         <tr>
@@ -22,20 +30,42 @@
             <th>Action</th>
         </tr>
     </thead>
+
     <tbody>
-        @foreach(var product in Model)
+        @foreach (var product in Model)
         {
             <tr>
                 <td>@product.Id</td>
                 <td>@product.Name</td>
                 <td>@product.Brand</td>
                 <td>@product.Category</td>
-                <td>N$@(product.Price)</td>
-                <td><img src="/products/@product.ImageFileName" width="100" /></td>
+                <td>N$@product.Price</td>
+
+                <td>
+                    @* CHANGED:
+                       Image is now loaded from SQL Server
+                       through the GetImage action *@
+                    <img src="/Products/GetImage/@product.Id"
+                         width="150" />
+                </td>
+
                 <td>@product.CreateAt.ToString("dd-MM-yyyy")</td>
+
                 <td style="white-space:nowrap">
-                    <a class="btn product-edit-btn" asp-controller="Products" asp-action="Edit" asp-route-id="@product.Id">Edit</a>
-                    <a class="btn product-delete-btn" asp-controller="Products" asp-action="Delete" asp-route-id="@product.Id" onclick="return confirm('Are you sure?')">Delete</a>
+                    <a class="btn product-edit-btn"
+                       asp-controller="Products"
+                       asp-action="Edit"
+                       asp-route-id="@product.Id">
+                        Edit
+                    </a>
+
+                    <a class="btn product-delete-btn"
+                       asp-controller="Products"
+                       asp-action="Delete"
+                       asp-route-id="@product.Id"
+                       onclick="return confirm('Are you sure?')">
+                        Delete
+                    </a>
                 </td>
             </tr>
         }

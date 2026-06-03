@@ -1,2 +1,19 @@
+# Visual Studio
 .vs/
-/.vs
+
+# Build output
+bin/
+obj/
+
+# User files
+*.user
+*.suo
+
+# Logs
+logs/
+
+# ASP.NET Core
+appsettings.Development.json
+
+# Node modules (if any)
+node_modules/

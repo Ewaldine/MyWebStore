@@ -171,8 +171,8 @@ C:\Users\A270507\source\repos\WebStore\MVC-CRUD-Wep-App\obj\Debug\net8.0\MyWebSt
 C:\Users\A270507\source\repos\WebStore\MVC-CRUD-Wep-App\obj\Debug\net8.0\ref\MyWebStore.dll
 C:\Users\A270507\sbn\mylearning\MyWebStore\MVC-CRUD-Wep-App\bin\Debug\net8.0\appsettings.Development.json
 C:\Users\A270507\sbn\mylearning\MyWebStore\MVC-CRUD-Wep-App\bin\Debug\net8.0\appsettings.json
-C:\Users\A270507\sbn\mylearning\MyWebStore\MVC-CRUD-Wep-App\bin\Debug\net8.0\MyWebStore.staticwebassets.endpoints.json
 C:\Users\A270507\sbn\mylearning\MyWebStore\MVC-CRUD-Wep-App\bin\Debug\net8.0\MyWebStore.staticwebassets.runtime.json
+C:\Users\A270507\sbn\mylearning\MyWebStore\MVC-CRUD-Wep-App\bin\Debug\net8.0\MyWebStore.staticwebassets.endpoints.json
 C:\Users\A270507\sbn\mylearning\MyWebStore\MVC-CRUD-Wep-App\bin\Debug\net8.0\MyWebStore.exe
 C:\Users\A270507\sbn\mylearning\MyWebStore\MVC-CRUD-Wep-App\bin\Debug\net8.0\MyWebStore.deps.json
 C:\Users\A270507\sbn\mylearning\MyWebStore\MVC-CRUD-Wep-App\bin\Debug\net8.0\MyWebStore.runtimeconfig.json
